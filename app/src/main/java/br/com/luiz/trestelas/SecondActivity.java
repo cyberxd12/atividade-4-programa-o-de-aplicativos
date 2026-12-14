@@ -29,6 +29,7 @@ public class SecondActivity extends AppCompatActivity {
             home.putExtra(NavigationData.NAME, name);
             home.putExtra(NavigationData.COLOR_RESPONSE,
                     getIntent().getStringExtra(NavigationData.COLOR_RESPONSE));
+            home.putExtra(NavigationData.COLOR, getIntent().getStringExtra(NavigationData.COLOR));
             // Sem resultado e sem encerrar a Second: cria outra Home na pilha.
             startActivity(home);
         });

@@ -22,6 +22,11 @@
     <string name="color_label">Cor favorita</string>
     <string name="send_color">Devolver cor</string>
     <string name="color_required">Digite uma cor</string>
+    <string name="save_responses">Salvar respostas</string>
+    <string name="saved_title">Respostas salvas</string>
+    <string name="saved_item_details">%1$s · %2$s</string>
+    <string name="load_error">Não foi possível carregar</string>
+    <string name="save_error">Não foi possível salvar</string>
     <string name="home_step">01 / INÍCIO</string>
     <string name="second_step">02 / CIDADE</string>
     <string name="third_step">03 / COR FAVORITA</string>

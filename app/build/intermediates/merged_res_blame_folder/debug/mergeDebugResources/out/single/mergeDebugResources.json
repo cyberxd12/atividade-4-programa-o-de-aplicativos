@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "br.com.luiz.trestelas.app-debug-25:/drawable_response_background.xml.flat",
+        "source": "br.com.luiz.trestelas.app-main-27:/drawable/response_background.xml"
+    },
+    {
+        "merged": "br.com.luiz.trestelas.app-debug-25:/layout_activity_second.xml.flat",
+        "source": "br.com.luiz.trestelas.app-main-27:/layout/activity_second.xml"
+    },
+    {
+        "merged": "br.com.luiz.trestelas.app-debug-25:/layout_activity_main.xml.flat",
+        "source": "br.com.luiz.trestelas.app-main-27:/layout/activity_main.xml"
+    },
+    {
+        "merged": "br.com.luiz.trestelas.app-debug-25:/drawable_ic_launcher.xml.flat",
+        "source": "br.com.luiz.trestelas.app-main-27:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "br.com.luiz.trestelas.app-debug-25:/layout_item_resposta.xml.flat",
+        "source": "br.com.luiz.trestelas.app-main-27:/layout/item_resposta.xml"
+    },
+    {
+        "merged": "br.com.luiz.trestelas.app-debug-25:/layout_activity_third.xml.flat",
+        "source": "br.com.luiz.trestelas.app-main-27:/layout/activity_third.xml"
+    }
+]

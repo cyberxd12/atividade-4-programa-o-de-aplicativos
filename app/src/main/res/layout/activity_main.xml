@@ -14,5 +14,10 @@
         <TextView style="@style/Label" android:layout_marginTop="28dp" android:text="@string/results_title" />
         <TextView android:id="@+id/city_response" style="@style/Response" android:text="@string/city_empty" />
         <TextView android:id="@+id/color_response" style="@style/Response" android:text="@string/color_empty" />
+        <Button android:id="@+id/save_responses" style="@style/ActionButton" android:text="@string/save_responses" />
+        <TextView style="@style/Label" android:layout_marginTop="28dp" android:text="@string/saved_title" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/saved_list"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false" />
     </LinearLayout>
 </ScrollView>
